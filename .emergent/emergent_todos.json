@@ -1,0 +1,34 @@
+[
+  {
+    "content": "Phase 1: Install 3D/animation dependencies (three, R3F, drei, postprocessing, gsap)",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 1: Build 3D hero POC (procedural drone, atmosphere, scroll camera)",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 1: Verify POC via screenshots + console checks, fix until working",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2: Get design guidelines from design_agent",
+    "status": "in_progress"
+  },
+  {
+    "content": "Phase 2: Centralized media config + curated stock media",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: Build full site (nav, hero, showreel, fly-through, work, services, equipment, about, contact, footer)",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: Mobile optimization, WebGL fallback, reduced-motion",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: End-to-end testing via testing_agent_v3 + fix all issues",
+    "status": "pending"
+  }
+]

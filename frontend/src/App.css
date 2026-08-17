@@ -1,0 +1,7 @@
+/* THIRD EYE SCENICS — app-level styles.
+   The app container must NOT be text-centered (cinematic editorial layout). */
+
+.App {
+    min-height: 100vh;
+    background-color: #06080c;
+}
